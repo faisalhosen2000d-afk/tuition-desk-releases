@@ -1,15 +1,15 @@
 {
-  "version": "0.1.23",
-  "notes": "TuitionDesk v0.1.23 (Windows & Android)",
-  "pub_date": "2026-12-11T00:51:23Z",
+  "version": "0.1.24",
+  "notes": "TuitionDesk v0.1.24 (Windows & Android)",
+  "pub_date": "2026-12-11T06:37:36Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "",
-      "url": "https://github.com/faisalhosen2000d-afk/tuition-desk-releases/releases/download/v0.1.23/tuition-desk_0.1.23_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNmRjb0RMNVJSRnFsYXNJNGswZTlHeU5odGVWeGJLWWp1MXRKcnJFNkh3UHRvZEE1b1NSZnJUM3JQYmFCdDVqRXRPa3hnajl2WEhEaVhKSFBUb3UvUWoxZlJ2bXpxZFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTcxMDE2CWZpbGU6dHVpdGlvbi1kZXNrXzAuMS4yNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjI0Ckt1am9SRnRyc08vTnF1b29sRGNlbWtXYWxRQkpXWUwrYWNRb1VHWjdWOWdLT2RJQ0lsNDluR0NEaWloQyt6b3NkYVg4VEs5cGkrNG9vWXlnMlpwWEFRPT0K",
+      "url": "https://github.com/faisalhosen2000d-afk/tuition-desk-releases/releases/download/v0.1.24/tuition-desk_0.1.24_x64-setup.exe"
     },
     "android-aarch64": {
       "signature": "",
-      "url": "https://github.com/faisalhosen2000d-afk/tuition-desk-releases/releases/download/v0.1.23/tuition-desk-android.apk"
+      "url": "https://github.com/faisalhosen2000d-afk/tuition-desk-releases/releases/download/v0.1.24/tuition-desk-android.apk"
     }
   }
 }
