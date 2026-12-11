@@ -1,15 +1,15 @@
 {
-  "version": "0.1.21",
-  "notes": "TuitionDesk v0.1.21 (Windows & Android)",
-  "pub_date": "2026-12-10T23:20:33Z",
+  "version": "0.1.22",
+  "notes": "TuitionDesk v0.1.22 (Windows & Android)",
+  "pub_date": "2026-12-11T00:21:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNmRjb0RMNVJSRnFMb2Y5S096RlphU3R2WXhiUk1uQWE3dEtBckxYOVB5R254YjFoWTF2Wk93YjhveDFNTEJPR2FoaWNseG1GbEtxd2NncEdtU3JJZGxaWlpYOHNLbkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQ0NzM3CWZpbGU6dHVpdGlvbi1kZXNrXzAuMS4yMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjIxClRZSU1uZ3lMYzZ2M1NLNkJLQ2FYK2VpejE4QkpkOHRHWkYrSk5kRDdyRk1FdXJ0OWhJUWYzVEFEUEh4UCtXblNsbXIvc2FnR21IUk53Skx1NEdaWUN3PT0K",
-      "url": "https://github.com/faisalhosen2000d-afk/tuition-desk-releases/releases/download/v0.1.21/tuition-desk_0.1.21_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNmRjb0RMNVJSRnFwTVRXL1k4bnFBd096b2ROOFhSbUFlV0p2cTF2b3JYZU1yMUI2blczdlAyOFhHNHdmMG45OUN2TklXK3crSXVGb2Z2cTR3a0FxVXE4QzhsbkdMRXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTQ4MzgzCWZpbGU6dHVpdGlvbi1kZXNrXzAuMS4yMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjIyCnFpK3FUOE9NUkxUVG9xMFJKbjZwMm9VSmhtNktxR3RjMHFFeXNyQmkrczQ0OEpHSFdvekpoNWxGOUpMMW10blRseE5pTkJXZ0IvakRXMmpBNVdlbEF3PT0K",
+      "url": "https://github.com/faisalhosen2000d-afk/tuition-desk-releases/releases/download/v0.1.22/tuition-desk_0.1.22_x64-setup.exe"
     },
     "android-aarch64": {
       "signature": "",
-      "url": "https://github.com/faisalhosen2000d-afk/tuition-desk-releases/releases/download/v0.1.21/tuition-desk-android.apk"
+      "url": "https://github.com/faisalhosen2000d-afk/tuition-desk-releases/releases/download/v0.1.22/tuition-desk-android.apk"
     }
   }
 }
